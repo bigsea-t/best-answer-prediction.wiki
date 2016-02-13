@@ -1,0 +1,4 @@
+- num of lines of codes
+- ignore code block
+- sentence structure
+- num of {chars, words, sentences}
