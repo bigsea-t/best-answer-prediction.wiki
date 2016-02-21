@@ -19,5 +19,5 @@ coef [[ 6.1424744   0.23576098]]
 ```
 
 ## Typical Answers
-* Edit [link](http://stackoverflow.com/questions/16797529/how-to-ensure-completeness-in-an-enum-switch-at-compile-time)
-* Answers [link](http://stackoverflow.com/questions/292878/signs-of-a-great-sql-developer)
+* (Pos) Edit [link](http://stackoverflow.com/questions/16797529/how-to-ensure-completeness-in-an-enum-switch-at-compile-time)
+* (Neg) Answers [link](http://stackoverflow.com/questions/292878/signs-of-a-great-sql-developer)
